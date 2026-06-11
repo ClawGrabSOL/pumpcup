@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>$PUMPCUP — The World Cup of the Trenches</title>
-<meta name="description" content="$PUMPCUP is the World Cup of the trenches. Solana traders compete head-to-head in elimination brackets using real on-chain PnL. Compete. Survive. Advance. Win." />
+<title>THE PUMP CUP — The World Cup of the Trenches</title>
+<meta name="description" content="THE PUMP CUP is the World Cup of the trenches. Solana traders compete head-to-head in elimination brackets using real on-chain PnL. Compete. Survive. Advance. Win." />
 <meta name="theme-color" content="#0a0d12" />
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-<meta property="og:title" content="$PUMPCUP — The World Cup of the Trenches" />
+<link rel="icon" type="image/png" href="assets/logo.png" />
+<link rel="apple-touch-icon" href="assets/logo.png" />
+<meta property="og:title" content="THE PUMP CUP — The World Cup of the Trenches" />
 <meta property="og:description" content="Compete against the best traders on Solana. Win rounds. Advance the bracket. Fight for the 150 SOL grand prize." />
+<meta property="og:image" content="assets/logo.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -29,10 +31,7 @@
 <!-- Nav -->
 <header class="nav">
   <a class="brand" href="#top">
-    <span class="brand-mark">
-      <span class="pill"><span class="pill-l"></span><span class="pill-r"></span></span>
-    </span>
-    <span class="brand-name">$PUMPCUP</span>
+    <img src="assets/logo.png" alt="PUMP CUP" class="brand-img" />
   </a>
   <nav class="nav-links">
     <a href="#how">How it works</a>
@@ -51,98 +50,11 @@
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="hero-inner">
-    <span class="eyebrow eyebrow-gold">⬢ Season 1 · Qualifications Open</span>
+    <span class="eyebrow eyebrow-gold">⬢ Season 1 · Coming Soon</span>
 
-    <div class="trophy-stage" aria-hidden="true">
-      <div class="spotlight"></div>
-      <svg class="trophy" viewBox="0 0 400 520" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="gold-grad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#FFE89A"/>
-            <stop offset="20%" stop-color="#FFD24A"/>
-            <stop offset="50%" stop-color="#E8A92C"/>
-            <stop offset="80%" stop-color="#B07315"/>
-            <stop offset="100%" stop-color="#8A560A"/>
-          </linearGradient>
-          <linearGradient id="gold-shine" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#fff8d6" stop-opacity="0"/>
-            <stop offset="50%" stop-color="#fff8d6" stop-opacity=".85"/>
-            <stop offset="100%" stop-color="#fff8d6" stop-opacity="0"/>
-          </linearGradient>
-          <linearGradient id="pill-green" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#5DFFAB"/>
-            <stop offset="100%" stop-color="#1FB573"/>
-          </linearGradient>
-          <linearGradient id="pill-white" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#ffffff"/>
-            <stop offset="100%" stop-color="#dfe9e3"/>
-          </linearGradient>
-          <radialGradient id="pill-glow" cx="0.5" cy="0.5" r="0.5">
-            <stop offset="0%" stop-color="#5DFFAB" stop-opacity=".7"/>
-            <stop offset="100%" stop-color="#5DFFAB" stop-opacity="0"/>
-          </radialGradient>
-          <filter id="goldglow"><feGaussianBlur stdDeviation="6"/></filter>
-        </defs>
-
-        <!-- Glow halo behind pill -->
-        <circle cx="200" cy="110" r="120" fill="url(#pill-glow)" class="pill-halo"/>
-
-        <!-- The pill (Pump.fun style) -->
-        <g class="pill-group">
-          <rect x="120" y="78" width="160" height="76" rx="38" fill="url(#pill-white)" />
-          <rect x="120" y="78" width="80" height="76" rx="38" fill="url(#pill-green)" />
-          <rect x="120" y="82" width="160" height="20" rx="10" fill="#ffffff" opacity=".35"/>
-          <rect x="120" y="78" width="160" height="76" rx="38" fill="none" stroke="#0d231a" stroke-opacity=".25" stroke-width="2"/>
-        </g>
-
-        <!-- Trophy body -->
-        <g class="trophy-body">
-          <!-- Handles -->
-          <path d="M120 220 C 60 220, 50 300, 110 310" stroke="url(#gold-grad)" stroke-width="14" fill="none" stroke-linecap="round"/>
-          <path d="M280 220 C 340 220, 350 300, 290 310" stroke="url(#gold-grad)" stroke-width="14" fill="none" stroke-linecap="round"/>
-
-          <!-- Cup -->
-          <path d="M110 180 L290 180 C 290 280, 260 340, 200 350 C 140 340, 110 280, 110 180 Z" fill="url(#gold-grad)" />
-          <!-- Rim -->
-          <ellipse cx="200" cy="180" rx="92" ry="14" fill="#FFEFA8"/>
-          <ellipse cx="200" cy="180" rx="92" ry="14" fill="none" stroke="#8A560A" stroke-width="2"/>
-          <!-- Cup shine -->
-          <path d="M135 200 Q 200 240, 265 200" stroke="url(#gold-shine)" stroke-width="6" fill="none" opacity=".6"/>
-          <!-- Engraved laurel -->
-          <g opacity=".55" stroke="#7a4a0a" stroke-width="1.4" fill="none">
-            <path d="M160 250 q 10 -14 22 -8 q -2 12 -14 14 q -2 8 4 14"/>
-            <path d="M240 250 q -10 -14 -22 -8 q 2 12 14 14 q 2 8 -4 14"/>
-            <text x="200" y="290" text-anchor="middle" font-family="Bebas Neue" font-size="22" fill="#7a4a0a" stroke="none" letter-spacing="2">PUMPCUP</text>
-          </g>
-
-          <!-- Stem -->
-          <rect x="186" y="350" width="28" height="40" fill="url(#gold-grad)"/>
-          <!-- Base layers -->
-          <ellipse cx="200" cy="395" rx="70" ry="14" fill="url(#gold-grad)"/>
-          <rect x="140" y="395" width="120" height="22" fill="url(#gold-grad)"/>
-          <ellipse cx="200" cy="417" rx="60" ry="10" fill="#B07315"/>
-          <rect x="120" y="425" width="160" height="38" rx="6" fill="url(#gold-grad)"/>
-          <ellipse cx="200" cy="463" rx="80" ry="14" fill="#8A560A"/>
-          <rect x="100" y="463" width="200" height="22" fill="url(#gold-grad)"/>
-          <ellipse cx="200" cy="485" rx="100" ry="16" fill="#6e4208"/>
-
-          <!-- Base plaque -->
-          <rect x="140" y="468" width="120" height="14" fill="#1a1208"/>
-          <text x="200" y="479" text-anchor="middle" font-family="Bebas Neue" font-size="11" fill="#FFD24A" letter-spacing="3">SEASON I · 2026</text>
-        </g>
-
-        <!-- Floating sparkles -->
-        <g class="sparkles">
-          <circle cx="60" cy="120" r="2" fill="#FFD24A" class="sparkle s1"/>
-          <circle cx="340" cy="160" r="2" fill="#FFD24A" class="sparkle s2"/>
-          <circle cx="80" cy="380" r="1.5" fill="#5DFFAB" class="sparkle s3"/>
-          <circle cx="330" cy="360" r="1.5" fill="#5DFFAB" class="sparkle s4"/>
-          <circle cx="200" cy="40" r="2.5" fill="#fff" class="sparkle s5"/>
-        </g>
-      </svg>
-
-      <div class="trophy-plinth"></div>
-      <div class="trophy-reflection"></div>
+    <div class="logo-stage" aria-hidden="true">
+      <div class="logo-spotlight"></div>
+      <img src="assets/logo.png" alt="THE PUMP CUP" class="logo-hero" />
     </div>
 
     <h1 class="hero-title">
@@ -160,14 +72,14 @@
         <span>Enter Tournament</span>
         <span class="btn-shine"></span>
       </a>
-      <a href="#brackets" class="btn btn-ghost">View Live Brackets →</a>
+      <a href="#brackets" class="btn btn-ghost">View Brackets →</a>
     </div>
 
     <div class="hero-stats">
-      <div><div class="hs-num" data-count="1432">0</div><div class="hs-lbl">Live Prize Pool · SOL</div></div>
-      <div><div class="hs-num" data-count="847">0</div><div class="hs-lbl">Registered Traders</div></div>
-      <div><div class="hs-num countdown" data-deadline="7">7d 00h</div><div class="hs-lbl">Until Next Tournament</div></div>
+      <div><div class="hs-num">150</div><div class="hs-lbl">SOL Grand Prize</div></div>
+      <div><div class="hs-num">2h</div><div class="hs-lbl">Per Match</div></div>
       <div><div class="hs-num">5</div><div class="hs-lbl">Regional Brackets</div></div>
+      <div><div class="hs-num">S1</div><div class="hs-lbl">Inaugural Season</div></div>
     </div>
   </div>
 </section>
@@ -330,36 +242,36 @@
     <div class="region glass" data-region="americas">
       <div class="region-flag">🌎</div>
       <h3>Americas</h3>
-      <div class="region-stats"><span>128 entrants</span><span>· Champion: <strong>TBD</strong></span></div>
-      <div class="region-bar"><div style="width:62%"></div></div>
+      <div class="region-stats"><span>Registration opens soon</span></div>
+      <div class="region-bar"><div style="width:0%"></div></div>
     </div>
     <div class="region glass" data-region="europe">
       <div class="region-flag">🌍</div>
       <h3>Europe</h3>
-      <div class="region-stats"><span>112 entrants</span><span>· Champion: <strong>TBD</strong></span></div>
-      <div class="region-bar"><div style="width:48%"></div></div>
+      <div class="region-stats"><span>Registration opens soon</span></div>
+      <div class="region-bar"><div style="width:0%"></div></div>
     </div>
     <div class="region glass" data-region="asia">
       <div class="region-flag">🌏</div>
       <h3>Asia</h3>
-      <div class="region-stats"><span>156 entrants</span><span>· Champion: <strong>TBD</strong></span></div>
-      <div class="region-bar"><div style="width:74%"></div></div>
+      <div class="region-stats"><span>Registration opens soon</span></div>
+      <div class="region-bar"><div style="width:0%"></div></div>
     </div>
     <div class="region glass" data-region="oceania">
       <div class="region-flag">🏝</div>
       <h3>Oceania</h3>
-      <div class="region-stats"><span>42 entrants</span><span>· Champion: <strong>TBD</strong></span></div>
-      <div class="region-bar"><div style="width:30%"></div></div>
+      <div class="region-stats"><span>Registration opens soon</span></div>
+      <div class="region-bar"><div style="width:0%"></div></div>
     </div>
     <div class="region glass region-wild" data-region="wild">
       <div class="region-flag">🃏</div>
       <h3>Wild Card</h3>
-      <div class="region-stats"><span>64 entrants</span><span>· Champion: <strong>TBD</strong></span></div>
-      <div class="region-bar"><div style="width:54%"></div></div>
+      <div class="region-stats"><span>Registration opens soon</span></div>
+      <div class="region-bar"><div style="width:0%"></div></div>
     </div>
   </div>
 
-  <!-- Interactive bracket tree -->
+  <!-- Empty bracket placeholder -->
   <div class="bracket-shell">
     <div class="bracket-controls">
       <div class="bracket-tabs">
@@ -369,19 +281,20 @@
         <button class="tab" data-tab="oceania">🏝 Oceania</button>
         <button class="tab" data-tab="wild">🃏 Wild Card</button>
       </div>
-      <div class="bracket-zoom">
-        <button class="zoom-btn" data-zoom="-">–</button>
-        <span class="zoom-val">100%</span>
-        <button class="zoom-btn" data-zoom="+">+</button>
+      <div class="bracket-status">
+        <span class="status-dot"></span>
+        <span>Awaiting Season 1 qualifiers</span>
       </div>
     </div>
 
-    <div class="bracket-viewport" id="bracketViewport">
-      <div class="bracket-tree" id="bracketTree">
-        <!-- injected by JS -->
+    <div class="bracket-viewport empty-state">
+      <div class="empty-card">
+        <div class="empty-icon">⌬</div>
+        <h3>Bracket draws after qualification</h3>
+        <p>Once Season 1 qualifications close, the regional brackets seed automatically and go live here. Drag to pan, scroll to zoom — soon.</p>
+        <a href="#enter" class="btn btn-primary">Join the waitlist</a>
       </div>
     </div>
-    <div class="bracket-hint">Drag to pan · scroll to zoom · click a trader to view their dossier</div>
   </div>
 </section>
 
@@ -390,11 +303,14 @@
   <div class="section-head">
     <span class="eyebrow">05 · Live matches</span>
     <h2>The trenches, live.</h2>
-    <p class="sub">Every active match streams real-time PnL, fills, and win probability. Pick a battle to watch.</p>
+    <p class="sub">When the tournament is live, every active match streams real-time PnL, fills, and win probability here.</p>
   </div>
 
-  <div class="live-grid" id="liveGrid">
-    <!-- injected by JS -->
+  <div class="empty-block glass">
+    <div class="empty-icon">●</div>
+    <h3>No matches in progress</h3>
+    <p>Season 1 kicks off shortly. Live match cards with PnL, trade feeds, and win probability will appear here once round one begins.</p>
+    <a href="#enter" class="btn btn-primary">Get notified</a>
   </div>
 </section>
 
@@ -408,15 +324,15 @@
 
   <div class="funding-grid">
     <div class="pool-card glass">
-      <div class="pool-eye">Current Prize Pool</div>
-      <div class="pool-val" id="poolVal">1,432 <span>SOL</span></div>
+      <div class="pool-eye">Season 1 Prize Pool Target</div>
+      <div class="pool-val">246 <span>SOL</span></div>
       <div class="pool-row">
-        <div><div class="pr-lbl">Next Tournament</div><div class="pr-val" id="nextTourney">7d 00h 00m</div></div>
-        <div><div class="pr-lbl">Spots Remaining</div><div class="pr-val">153</div></div>
+        <div><div class="pr-lbl">Grand Prize</div><div class="pr-val">150 SOL</div></div>
+        <div><div class="pr-lbl">Status</div><div class="pr-val">Funding</div></div>
       </div>
       <div class="pool-grow">
-        <div class="grow-bar"><div class="grow-fill"></div></div>
-        <div class="grow-meta"><span>+42 SOL today</span><span>Target: 2,000 SOL</span></div>
+        <div class="grow-bar"><div class="grow-fill" style="width:0%"></div></div>
+        <div class="grow-meta"><span>Pool accumulating</span><span>Target: 246 SOL</span></div>
       </div>
     </div>
 
@@ -434,7 +350,7 @@
   <div class="section-head">
     <span class="eyebrow">07 · Leaderboards</span>
     <h2>The records that matter.</h2>
-    <p class="sub">Across every season, every region, every match. The wall of legends.</p>
+    <p class="sub">Across every season, every region, every match. The wall of legends — populated round one.</p>
   </div>
 
   <div class="lb-tabs">
@@ -445,8 +361,11 @@
     <button class="lb-tab" data-lb="upsets">Greatest Upsets</button>
   </div>
 
-  <div class="lb-table glass" id="lbTable">
-    <!-- injected by JS -->
+  <div class="empty-block glass">
+    <div class="empty-icon">📊</div>
+    <h3 id="lbEmptyTitle">No champions crowned yet</h3>
+    <p>Leaderboards populate when Season 1 starts. Be the first name on the wall.</p>
+    <a href="#enter" class="btn btn-primary">Compete in Season 1</a>
   </div>
 </section>
 
@@ -459,38 +378,34 @@
   </div>
 
   <div class="hall-grid">
-    <div class="champ glass champ-featured">
+    <div class="champ glass champ-featured champ-locked">
       <div class="champ-trophy">
         <div class="champ-ring"></div>
         🏆
       </div>
-      <div class="champ-season">Season 0 · Pilot</div>
-      <h3>@degenking</h3>
-      <div class="champ-stats">
-        <div><span>+412%</span><small>Final PnL</small></div>
-        <div><span>7-0</span><small>Match Record</small></div>
-        <div><span>150 SOL</span><small>Lifetime</small></div>
-      </div>
-      <a href="#" class="champ-link">Champion profile →</a>
+      <div class="champ-season">Season 1 · TBD</div>
+      <h3>UNCROWNED</h3>
+      <p class="champ-tagline">The first PUMPCUP champion has not been crowned. Be the inaugural name in the Hall.</p>
+      <a href="#enter" class="champ-link">Compete in Season 1 →</a>
     </div>
 
-    <div class="champ glass">
-      <div class="champ-trophy small">🥈</div>
-      <div class="champ-season">Season 0 · Runner Up</div>
-      <h3>@solbender</h3>
-      <div class="champ-mini">+287% · 58.5 SOL</div>
-    </div>
-    <div class="champ glass">
-      <div class="champ-trophy small">🥉</div>
-      <div class="champ-season">Season 0 · 3rd Place</div>
-      <h3>@printergobrr</h3>
-      <div class="champ-mini">+219% · 23.4 SOL</div>
+    <div class="champ glass champ-locked">
+      <div class="champ-trophy small">🔒</div>
+      <div class="champ-season">Season 2</div>
+      <h3>—</h3>
+      <div class="champ-mini">Locked</div>
     </div>
     <div class="champ glass champ-locked">
       <div class="champ-trophy small">🔒</div>
-      <div class="champ-season">Season I</div>
-      <h3>TBD</h3>
-      <div class="champ-mini">Currently in qualifications</div>
+      <div class="champ-season">Season 3</div>
+      <h3>—</h3>
+      <div class="champ-mini">Locked</div>
+    </div>
+    <div class="champ glass champ-locked">
+      <div class="champ-trophy small">🔒</div>
+      <div class="champ-season">Season 4</div>
+      <h3>—</h3>
+      <div class="champ-mini">Locked</div>
     </div>
   </div>
 </section>
@@ -520,11 +435,11 @@
 <!-- ENTER CTA -->
 <section class="enter" id="enter">
   <div class="enter-inner">
-    <span class="eyebrow eyebrow-gold">🏁 Qualifications open</span>
+    <span class="eyebrow eyebrow-gold">🏁 Season 1 — Coming Soon</span>
     <h2>Step into the trenches.</h2>
     <p>Connect X. Lock your handle. Trade for blood. The bracket waits for no one.</p>
     <div class="enter-actions">
-      <a class="btn btn-primary big" href="#"><span>Enter Tournament</span><span class="btn-shine"></span></a>
+      <a class="btn btn-primary big" href="#"><span>Join the Waitlist</span><span class="btn-shine"></span></a>
       <a class="btn btn-ghost big" href="#brackets">View Brackets</a>
     </div>
   </div>
@@ -535,9 +450,8 @@
 <footer>
   <div class="foot-inner">
     <div class="foot-brand">
-      <span class="brand-mark"><span class="pill"><span class="pill-l"></span><span class="pill-r"></span></span></span>
+      <img src="assets/logo.png" alt="PUMP CUP" class="foot-img" />
       <div>
-        <div class="foot-name">$PUMPCUP</div>
         <div class="foot-tag">"The World Cup of the Trenches."</div>
       </div>
     </div>
@@ -546,35 +460,10 @@
     </div>
     <div class="foot-meta">
       <div>Powered by Solana · Built for degens.</div>
-      <div>© <span id="year"></span> $PUMPCUP. All matches on-chain.</div>
+      <div>© <span id="year"></span> THE PUMP CUP. All matches on-chain.</div>
     </div>
   </div>
 </footer>
-
-<!-- Trader dossier modal -->
-<div class="dossier" id="dossier" aria-hidden="true">
-  <div class="dossier-bg"></div>
-  <div class="dossier-card glass">
-    <button class="dossier-close" id="dossierClose">✕</button>
-    <div class="dossier-head">
-      <div class="dossier-avatar" id="dossierAvatar"></div>
-      <div>
-        <div class="dossier-handle" id="dossierHandle">@trader</div>
-        <div class="dossier-wallet" id="dossierWallet">—</div>
-      </div>
-      <div class="dossier-rank" id="dossierRank">#1</div>
-    </div>
-    <div class="dossier-stats" id="dossierStats"></div>
-    <div class="dossier-section">
-      <h4>Current positions</h4>
-      <div class="dossier-pos" id="dossierPos"></div>
-    </div>
-    <div class="dossier-section">
-      <h4>Tournament record</h4>
-      <div class="dossier-record" id="dossierRecord"></div>
-    </div>
-  </div>
-</div>
 
 <script src="app.js"></script>
 </body>
