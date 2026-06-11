@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE89A"/>
+      <stop offset="60%" stop-color="#FFD24A"/>
+      <stop offset="100%" stop-color="#B07315"/>
+    </linearGradient>
+    <linearGradient id="p" x1="0" x2="1">
+      <stop offset="0%" stop-color="#5DFFAB"/>
+      <stop offset="50%" stop-color="#5DFFAB"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#07090d"/>
+  <!-- pill -->
+  <rect x="18" y="8" width="28" height="12" rx="6" fill="url(#p)" stroke="#0d231a" stroke-width="0.6"/>
+  <!-- trophy cup -->
+  <path d="M16 24 L48 24 C 48 38, 42 46, 32 48 C 22 46, 16 38, 16 24 Z" fill="url(#g)"/>
+  <!-- handles -->
+  <path d="M16 26 C 8 26, 8 38, 18 40" stroke="url(#g)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M48 26 C 56 26, 56 38, 46 40" stroke="url(#g)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- stem & base -->
+  <rect x="28" y="48" width="8" height="6" fill="url(#g)"/>
+  <rect x="18" y="54" width="28" height="6" rx="2" fill="url(#g)"/>
+</svg>
